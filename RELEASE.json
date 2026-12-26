@@ -1,0 +1,9 @@
+{
+ "commit": "b92921ef9c66e8ff98b3c8bc1d95ed48a7b34e9a",
+ "environment": "prod",
+ "fingerprint_url": "https://polyscribe.ai/agent-connector",
+ "public_keys_sha256": "8cf932416a5fe03baff297628f680d9c1b65ba2f20fd10bb5df6e087e7c19ae0",
+ "reader_sha256": "7906d93cfb86c9153171527b6f8cc460635ddddff5ffbda237ddb42bf4053ccb",
+ "repository": "polyscribe-ai/agent-connector",
+ "version": "0.2.0"
+}

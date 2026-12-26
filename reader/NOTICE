@@ -1,0 +1,4 @@
+Required Notice: Copyright 2026 Polyscribe, Inc. (https://polyscribe.ai)
+
+LICENSE is the PolyForm Shield License 1.0.0. It covers the files in this package and nothing else of Polyscribe's.
+The Python packages named in requirements.txt are not part of it. They keep their own licenses, listed in README.md.
